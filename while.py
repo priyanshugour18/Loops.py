@@ -194,7 +194,7 @@
 #     n = n//10
 
 
-     ## find all the prime number in a range
+        ## find all the prime number in a range
 # n = int(input("tell your range: "))
 # for j in range(2,n+1):
 #     n = j
@@ -205,7 +205,7 @@
 #        print(n)
 
 
-         # palindrome using for loop
+        ## palindrome using for loop
 # n = int(input("enter number: "))
 # original = n
 # rev = 0
@@ -220,7 +220,7 @@
 #     print("not a palindrome")
 
 
-    # armstrong number
+         ## armstrong number
     # an armstrong numbetr is a number whose sum of digit raised to the power of the total number
    # of digits equals the original number
 # ex - 1**3 + 5**3 + 3**3 = 153
@@ -243,7 +243,7 @@
 #     print("not a armstrong number")
 
 
-     # strong number
+        ## strong number
 
 #
 # original = n
@@ -262,24 +262,112 @@
 
 
     
-    ##  print all the strong number in a range (1, n)
-n = int(input("enter number: "))
+        ##  print all the strong number in a range (1, n)
+# n = int(input("enter number: "))
 
-for i in range(1,n+1):
-    n = i
-    sum = 0
+# for i in range(1,n+1):
+#     n = i
+#     sum = 0
 
-    while n > 0:
-       digit = n % 10
+#     while n > 0:
+#        digit = n % 10
 
 
-       fact = 1
-       for j in range(1,digit+1):
-           fact *= j
+#        fact = 1
+#        for j in range(1,digit+1):
+#            fact *= j
 
-       sum += fact
-       n = n // 10
+#        sum += fact
+#        n = n // 10
 
-    if sum == i:
-       print(i)
+#     if sum == i:
+#        print(i)
+
+    ## fibonacci series   using while loop
+
+# n = int(input("enter number: "))
+# a = 0
+# b = 1
+# count = 0
+
+# while count <= n:
+#     print(a, end=" ")
+#     c = a + b
+#     a = b
+#     b = c
+#     count += 1
+
+        ## calculate sum of a digit until a single digit remains.
+
+# n = int(input("enter number: "))
+
+# while n > 10:
+#     sum = 0
+
+#     while n > 0:
+#         digit = n % 10
+#         sum += digit
+#         n = n // 10
+
+#     n = sum
+# print("final single digit: ", n)
+
+        ## perfect number
+
+# n = 1
+
+# while n <= 1000:
+#     i = 1
+#     sum = 0
+
+#     while i < n:
+#         if n % i == 0:
+#             sum += i
+#         i += 1
+
+#     if sum == n:
+#         print(n)
+#     n += 1
+
+
+       ## print all the strong number in a range (1-n)
+
+# n = int(input("entr number: "))
+# for i in range(1,n+1):
+#     sum = 0
+#     n = i
+
+#     while n > 0:
+#         digit = n % 10
+
+#         fact = 1
+#         for j in range(1,digit+1):
+#             fact *= j
+
+#         sum = sum + fact
+#         n = n // 10
+
+#     if sum == i:
+#        print(i)
+
+            ### strong number for 1-n
+# a = int(input("enter number: "))
+# for i in range(1,a+1):
+#     n = i
+#     copy = n
+#     sum = 0
+
+#     while n > 0:
+#        digit = n % 10
+
+#        fact = 1
+#        for j in range(1,digit+1):
+#            fact *= j
+
+#        sum += fact
+#        n = n // 10
+
+#     if sum == copy:
+#        print(copy)
+
 
